@@ -437,8 +437,8 @@ section {
 /* Back to Top Button */
 #scrollTopBtn {
     position: fixed;
-    bottom: 95px;
-    right: 28px;
+    bottom: 28px;
+    left: 28px;
     width: 48px;
     height: 48px;
     border-radius: 50%;
